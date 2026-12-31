@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="296" viewBox="0 0 420 296">
+<title>TRACE — Image provenance</title>
+<style>text{font-family:Arial,sans-serif;fill:#873d25}
+@keyframes wave{to{transform:scaleY(.35)}}.wave{animation:wave 1.6s ease-in-out infinite alternate}
+@keyframes scan{to{transform:translateY(80px)}}.scan{animation:scan 3s ease-in-out infinite alternate}
+@keyframes run{to{stroke-dashoffset:-100}}.run{animation:run 5s linear infinite}
+@media(prefers-reduced-motion:reduce){.run,.wave,.scan{animation:none}}</style>
+<rect width="420" height="296" rx="22" fill="#fbe4cd"/>
+<text x="26" y="44" style="font:22px monospace">02</text>
+<path d="M367 49l25 -25m-24 0h24v24" stroke="#873d25" stroke-width="4" fill="none"/>
+<g stroke="#873d25" fill="none"><path d="M123 74V42h32m110 0h32v32m0 51v32h-32m-110 0h-32v-32" stroke-width="4"/><ellipse cx="210" cy="100" rx="51" ry="25" transform="rotate(0 210 100)" stroke-width="1.3"/><ellipse cx="210" cy="100" rx="51" ry="25" transform="rotate(15 210 100)" stroke-width="1.3"/><ellipse cx="210" cy="100" rx="51" ry="25" transform="rotate(30 210 100)" stroke-width="1.3"/><ellipse cx="210" cy="100" rx="51" ry="25" transform="rotate(45 210 100)" stroke-width="1.3"/><ellipse cx="210" cy="100" rx="51" ry="25" transform="rotate(60 210 100)" stroke-width="1.3"/><ellipse cx="210" cy="100" rx="51" ry="25" transform="rotate(75 210 100)" stroke-width="1.3"/><ellipse cx="210" cy="100" rx="51" ry="25" transform="rotate(90 210 100)" stroke-width="1.3"/><ellipse cx="210" cy="100" rx="51" ry="25" transform="rotate(105 210 100)" stroke-width="1.3"/><ellipse cx="210" cy="100" rx="51" ry="25" transform="rotate(120 210 100)" stroke-width="1.3"/><ellipse cx="210" cy="100" rx="51" ry="25" transform="rotate(135 210 100)" stroke-width="1.3"/><ellipse cx="210" cy="100" rx="51" ry="25" transform="rotate(150 210 100)" stroke-width="1.3"/><ellipse cx="210" cy="100" rx="51" ry="25" transform="rotate(165 210 100)" stroke-width="1.3"/><path d="M118 60H302" class="scan" stroke="#ec6c34" stroke-width="4"/><circle cx="210" cy="100" r="10" fill="#873d25"/></g><text x="210" y="222" text-anchor="middle" font-size="53" font-weight="bold" letter-spacing="-2">TRACE</text><text x="210" y="265" text-anchor="middle" font-size="30">Image provenance</text></svg>

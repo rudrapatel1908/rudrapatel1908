@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="296" viewBox="0 0 420 296">
+<title>Safe Marg — Road safety</title>
+<style>text{font-family:Arial,sans-serif;fill:#244990}
+@keyframes wave{to{transform:scaleY(.35)}}.wave{animation:wave 1.6s ease-in-out infinite alternate}
+@keyframes scan{to{transform:translateY(80px)}}.scan{animation:scan 3s ease-in-out infinite alternate}
+@keyframes run{to{stroke-dashoffset:-100}}.run{animation:run 5s linear infinite}
+@media(prefers-reduced-motion:reduce){.run,.wave,.scan{animation:none}}</style>
+<rect width="420" height="296" rx="22" fill="#dbe6ff"/>
+<text x="26" y="44" style="font:22px monospace">03</text>
+<path d="M367 49l25 -25m-24 0h24v24" stroke="#244990" stroke-width="4" fill="none"/>
+<g stroke="#244990" fill="none"><path d="M66 70C160 145 261 -32 359 45" opacity=".15" stroke-width="2"/><path d="M66 82C160 157 261 -20 359 57" opacity=".15" stroke-width="2"/><path d="M66 94C160 169 261 -8 359 69" opacity=".15" stroke-width="2"/><path d="M66 106C160 181 261 4 359 81" opacity=".15" stroke-width="2"/><path d="M66 118C160 193 261 16 359 93" opacity=".15" stroke-width="2"/><path d="M66 130C160 205 261 28 359 105" opacity=".15" stroke-width="2"/><path d="M66 142C160 217 261 40 359 117" opacity=".15" stroke-width="2"/><path d="M66 154C160 229 261 52 359 129" opacity=".15" stroke-width="2"/><path d="M66 166C160 241 261 64 359 141" opacity=".15" stroke-width="2"/><path d="M94 133C130 18 254 204 319 71" stroke-width="19"/><path d="M94 133C130 18 254 204 319 71" stroke="#fff" stroke-width="3" stroke-dasharray="4 4" pathLength="100"/><path d="M94 133C130 18 254 204 319 71" class="run" stroke="#ffad5a" stroke-width="12" stroke-linecap="round" stroke-dasharray="1 99" pathLength="100"/><circle cx="94" cy="133" r="10" fill="white" stroke-width="6"/><path d="M319 80Q274 31 319 28Q364 31 319 80" fill="#244990"/><circle cx="319" cy="47" r="7" fill="#fff"/></g><text x="210" y="222" text-anchor="middle" font-size="53" font-weight="bold" letter-spacing="-2">Safe Marg</text><text x="210" y="265" text-anchor="middle" font-size="30">Road safety</text></svg>
